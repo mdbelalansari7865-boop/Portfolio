@@ -11,7 +11,7 @@ export const personalInfo = {
   college: "Swami Vivekanand Institute of Engineering and Technology",
   location: "Rajpura, India",
   email: "mdbelalansari7865@gmail.com",
-  github: "https://github.com/mdbelalansari7865",
+  github: "https://github.com/mdbelalansari7865-boop",
   linkedin: "https://www.linkedin.com/in/md-belal-ansari",
   resumeUrl: "#resume", // Link to your hosted resume PDF or Google Drive
   about: {
